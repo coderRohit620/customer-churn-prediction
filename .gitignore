@@ -1,0 +1,31 @@
+# --- Secrets / environment ---
+.env
+
+# --- Python ---
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- IDE ---
+.vscode/
+.idea/
+
+# --- Project data / artifacts (raw data & trained models can be large / private) ---
+data/raw/*.csv
+models/*.pkl
+logs/*.log
+
+# Keep folder structure in git even though contents are ignored
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+!logs/.gitkeep
